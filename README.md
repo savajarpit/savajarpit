@@ -23,46 +23,47 @@
 
 <h3 align="left">Languages, Databases & Support Tools:</h3>
 <p align="left">
-  <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/>
+  <a href="https://mongodb.com" target="_blank" rel="noreferrer">
+    <img src="https://githubusercontent.com" alt="mongodb" width="40" height="40"/>
   </a>
-  <a href="https://www.postgresql.org" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/>
+  <a href="https://postgresql.org" target="_blank" rel="noreferrer">
+    <img src="https://githubusercontent.com" alt="postgresql" width="40" height="40"/>
   </a>
-  <a href="https://www.mysql.com/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/>
+  <a href="https://mysql.com" target="_blank" rel="noreferrer">
+    <img src="https://githubusercontent.com" alt="mysql" width="40" height="40"/>
   </a>
   <a href="https://nodejs.org" target="_blank" rel="noreferrer">
-    <img src="https://githubusercontent.com" alt="nodejs" width="40" height="40"/>
+    <img src="https://jsdelivr.net" alt="nodejs" width="40" height="40"/>
   </a>
   <a href="https://nestjs.com" target="_blank" rel="noreferrer">
-    <img src="https://githubusercontent.com" alt="nestjs" width="40" height="40"/>
+    <img src="https://jsdelivr.net" alt="nestjs" width="40" height="40"/>
   </a>
-  <a href="https://reactjs.org/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/>
+  <a href="https://reactjs.org" target="_blank" rel="noreferrer">
+    <img src="https://githubusercontent.com" alt="react" width="40" height="40"/>
   </a>
   <a href="https://nextjs.org" target="_blank" rel="noreferrer">
-    <img src="https://worldvectorlogo.com" alt="nextjs" width="40" height="40"/>
+    <img src="https://jsdelivr.net" alt="nextjs" width="40" height="40"/>
   </a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/>
+  <a href="https://mozilla.org" target="_blank" rel="noreferrer">
+    <img src="https://githubusercontent.com" alt="javascript" width="40" height="40"/>
   </a>
-  <a href="https://postman.com" target="_blank" rel="noreferrer">
-    <img src="https://vectorlogo.zone" alt="postman" width="40" height="40"/>
+  <a href="https://www.postman.com/" target="_blank" rel="noreferrer">
+    <img src="https://jsdelivr.net" alt="postman" width="40" height="40"/>
   </a>
   <a href="https://linux.org" target="_blank" rel="noreferrer">
-    <img src="https://githubusercontent.com" alt="linux" width="40" height="40"/>
+    <img src="https://jsdelivr.net" alt="linux" width="40" height="40"/>
   </a>
-  <a href="https://git-scm.com/" target="_blank" rel="noreferrer">
-    <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/>
+  <a href="https://git-scm.com" target="_blank" rel="noreferrer">
+    <img src="https://vectorlogo.zone" alt="git" width="40" height="40"/>
   </a>
-  <a href="https://www.python.org" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/>
+  <a href="https://python.org" target="_blank" rel="noreferrer">
+    <img src="https://githubusercontent.com" alt="python" width="40" height="40"/>
   </a>
-  <a href="https://www.java.com" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/>
+  <a href="https://java.com" target="_blank" rel="noreferrer">
+    <img src="https://githubusercontent.com" alt="java" width="40" height="40"/>
   </a>
-  <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer">
-    <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/>
+  <a href="https://tailwindcss.com" target="_blank" rel="noreferrer">
+    <img src="https://vectorlogo.zone" alt="tailwind" width="40" height="40"/>
   </a>
 </p>
+
